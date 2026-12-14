@@ -91,3 +91,4 @@ public class Player implements Comparable<Player> {
                 + ", bestScore=" + bestScore + "}";
     }
 }
+// Player model for profile and stats
