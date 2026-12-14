@@ -11,3 +11,4 @@ public interface Repository<T> {
     boolean deleteById(String id) throws DatabaseConnectionException;
     int count() throws DatabaseConnectionException;
 }
+// Base generic repository interface
