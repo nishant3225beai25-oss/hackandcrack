@@ -17,3 +17,4 @@ public class JdbcScoreDAO implements Repository<Score> {
     @Override
     public int count() throws DatabaseConnectionException { throw new DatabaseConnectionException("Not implemented (Phase 2)"); }
 }
+// JDBC DAO for scores table
