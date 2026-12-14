@@ -40,3 +40,4 @@ public class ScoreRepository implements Repository<Score> {
         return scores.stream().mapToInt(Score::getPoints).average().orElse(0.0);
     }
 }
+// Repository for score data access
