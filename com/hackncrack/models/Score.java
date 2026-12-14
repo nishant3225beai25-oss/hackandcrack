@@ -48,3 +48,4 @@ public class Score {
                 + ", game='" + gameType + "', at=" + timestamp + "}";
     }
 }
+// Score model for game results
