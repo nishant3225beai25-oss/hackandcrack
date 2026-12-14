@@ -1,3 +1,4 @@
+newuser|newuser|1|0|0|0|0|0
 ghost|GhostCoder|0|0|0|0|0|0
 agamdeep|agamdeep0406|1|85|160|160|2|0
-hemant|hemant08|1|396|765|258|10|0
+hemant|hemant08|2|653|1271|258|16|0
