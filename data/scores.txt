@@ -10,3 +10,9 @@ hemant|0|0|0|Binary Decoder
 hemant|0|0|0|Password Cracker
 hemant|17|25|0|Password Cracker
 hemant|20|40|0|Word Scramble
+hemant|121|63|0|Logic Gate
+hemant|130|50|0|Number Guesser
+hemant|124|79|0|Word Scramble
+hemant|74|29|0|Number Guesser
+hemant|0|0|0|Binary Decoder
+hemant|57|25|0|Number Guesser
